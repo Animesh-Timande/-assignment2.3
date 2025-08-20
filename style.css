@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: url(image/hotelimg.jfif);
+background-size: cover;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.card{
+    padding:10px;  
+    background-color: yellow;
+    border-radius:14px 14px  0px 0px;
+}
+p{
+    font-size: 19px;
+}
+button{
+    columns: black;
+    background-color: white;
+    border-radius: 5px;
+    padding: 10px;
+    width: 110px;
+}
